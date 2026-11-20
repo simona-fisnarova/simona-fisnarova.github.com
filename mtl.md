@@ -26,16 +26,12 @@ a budou zde vyvěšovány postupně v průběhu semestru.
   [řešení](mtl/bonus/bonus1-reseni.pdf)
 - [Bonus 2 - prez](mtl/bonus/bonus2.pdf),  deadline 2.11.2026,
   [řešení](mtl/bonus/bonus2-reseni.pdf)
-- [Bonus 3 - prez](mtl/bonus/bonus3.pdf),  deadline 16.11.2026
+- [Bonus 3 - prez](mtl/bonus/bonus3.pdf),  deadline 16.11.2026,
+  [řešení](mtl/bonus/bonus3-reseni.pdf)
 - [Bonus 4 - prez](mtl/bonus/bonus4.pdf),  deadline 30.11.2026
  
 <!-- 
--  [Bonus 2 - prez](mtl/bonus/bonus2.pdf),  deadline 2.11.2026, 
-  [řešení](mtl/bonus/bonus2-reseni.pdf)
-- [Bonus 3 - prez](mtl/bonus/bonus3.pdf),  deadline 16.11.2026,
-  [řešení](mtl/bonus/bonus3-reseni.pdf)
-- [Bonus 4 - prez](mtl/bonus/bonus4.pdf),  deadline 30.11.2026,
-  [řešení](mtl/bonus/bonus4-reseni.pdf)
+
 - [Bonus 5 - prez](mtl/bonus/bonus5.pdf),  deadline 14.12.2026,
   [řešení](mtl/bonus/bonus5-reseni.pdf)
 
@@ -53,10 +49,7 @@ a budou zde vyvěšovány postupně v průběhu semestru.
 
   
 <!--
-- [Bonus 3 - kombi](mtl/bonus/bonus3-kombi.pdf),  deadline 10.11.2025,
-  [řešení](mtl/bonus/bonus3-reseni_k.pdf)  
-- [Bonus 4 - kombi](mtl/bonus/bonus4-kombi.pdf),  deadline 24.11.2025,
-  [řešení](mtl/bonus/bonus4-reseni_k.pdf)  
+
 - [Bonus 5 - kombi](mtl/bonus/bonus5-kombi.pdf),  deadline 15.12.2025,
   [řešení](mtl/bonus/bonus5-reseni_k.pdf)  
 
