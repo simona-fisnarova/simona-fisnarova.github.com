@@ -45,8 +45,9 @@ a budou zde vyvěšovány postupně v průběhu semestru.
    [řešení](mtl/bonus/bonus2-reseni_k.pdf)
 - [Bonus 3 - kombi](mtl/bonus/bonus3-kombi.pdf),  deadline 2.11.2026,
   [řešení](mtl/bonus/bonus3-reseni_k.pdf)
-- [Bonus 4 - kombi](mtl/bonus/bonus4-kombi.pdf),  deadline 23.11.2026
-
+- [Bonus 4 - kombi](mtl/bonus/bonus4-kombi.pdf),  deadline 23.11.2026,
+  [řešení](mtl/bonus/bonus4-reseni_k.pdf)
+- [Bonus 5 - kombi](mtl/bonus/bonus5-kombi.pdf),  deadline 14.12.2026
   
 <!--
 
