@@ -28,7 +28,8 @@ a budou zde vyvěšovány postupně v průběhu semestru.
   [řešení](mtl/bonus/bonus2-reseni.pdf)
 - [Bonus 3 - prez](mtl/bonus/bonus3.pdf),  deadline 16.11.2026,
   [řešení](mtl/bonus/bonus3-reseni.pdf)
-- [Bonus 4 - prez](mtl/bonus/bonus4.pdf),  deadline 30.11.2026
+- [Bonus 4 - prez](mtl/bonus/bonus4.pdf),  deadline 30.11.2026,
+  [řešení](mtl/bonus/bonus4-reseni.pdf)
 - [Bonus 5 - prez](mtl/bonus/bonus5.pdf),  deadline 14.12.2026
   
 <!-- 
