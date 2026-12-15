@@ -32,8 +32,8 @@ a budou zde vyvěšovány postupně v průběhu semestru.
   [řešení](mtl/bonus/bonus4-reseni.pdf)
 - [Bonus 5 - prez](mtl/bonus/bonus5.pdf),  deadline 14.12.2026,
   [řešení](mtl/bonus/bonus5-reseni.pdf)
-<!-- 
 
+<!-- 
   -->
 
 #### ✏️ Bonusové úkoly pro studenty kombinované formy:
@@ -50,10 +50,8 @@ a budou zde vyvěšovány postupně v průběhu semestru.
   [řešení](mtl/bonus/bonus5-reseni.pdf)  
 
 <!--
-
-
-  
 -->
+
 ---
 
 ### 📖 Přednášky a cvičení (PDF) 
